@@ -12775,6 +12775,11 @@
             "description": "A number that is auto incrementing with every revision of the document that is saved",
             "readOnly": true
           },
+          "stateGeneration": {
+            "type": "number",
+            "description": "The generation of the document's collaborative state. It increments each time the state is replaced with a new state that has no edit history.",
+            "readOnly": true
+          },
           "createdAt": {
             "type": "string",
             "description": "The date and time that this object was created",

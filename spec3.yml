@@ -4366,6 +4366,9 @@ paths:
                 recursive:
                   type: boolean
                   description: Whether child documents should also be duplicated
+                comments:
+                  type: boolean
+                  description: Whether comments should also be duplicated
                 publish:
                   type: boolean
                   description: Whether the new document should be published

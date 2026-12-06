@@ -12856,6 +12856,47 @@
                 ]
               }
             }
+          },
+          "sourceMetadata": {
+            "type": "object",
+            "nullable": true,
+            "readOnly": true,
+            "description": "Metadata about the external source this document was imported from, if any. Only returned on authenticated, non-public requests.",
+            "properties": {
+              "importedAt": {
+                "type": "string",
+                "format": "date-time",
+                "readOnly": true,
+                "description": "The date and time that the document was imported."
+              },
+              "importType": {
+                "type": "string",
+                "readOnly": true,
+                "description": "The file format the document was imported from, if any.",
+                "example": "outline-markdown"
+              },
+              "createdByName": {
+                "type": "string",
+                "readOnly": true,
+                "description": "The name of the creator of the original external source."
+              },
+              "fileName": {
+                "type": "string",
+                "readOnly": true,
+                "description": "The original source file name, if the document was imported from a file."
+              },
+              "originalDocumentId": {
+                "type": "string",
+                "format": "uuid",
+                "readOnly": true,
+                "description": "Identifier of the original document when this one was duplicated."
+              },
+              "externalUrl": {
+                "type": "string",
+                "readOnly": true,
+                "description": "A link to the item in the external source the document was imported from, if any."
+              }
+            }
           }
         }
       },

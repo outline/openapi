@@ -2015,7 +2015,8 @@ paths:
                 text:
                   type: string
                   maxLength: 10000
-                  description: The body of the comment in markdown.
+                  description: The body of the comment in markdown. May contain a
+                    maximum of 10 images.
                   example: Sounds great
                 anchorText:
                   type: string
@@ -2120,7 +2121,8 @@ paths:
                 text:
                   type: string
                   maxLength: 10000
-                  description: The body of the comment in markdown.
+                  description: The body of the comment in markdown. May contain a
+                    maximum of 10 images.
                   example: Sounds great
               required:
                 - id

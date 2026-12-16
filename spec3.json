@@ -2653,7 +2653,7 @@
                   "text": {
                     "type": "string",
                     "maxLength": 10000,
-                    "description": "The body of the comment in markdown.",
+                    "description": "The body of the comment in markdown. May not contain more than 10 images.",
                     "example": "Sounds great"
                   },
                   "anchorText": {
@@ -2799,7 +2799,7 @@
                   "text": {
                     "type": "string",
                     "maxLength": 10000,
-                    "description": "The body of the comment in markdown.",
+                    "description": "The body of the comment in markdown. May not contain more than 10 images.",
                     "example": "Sounds great"
                   }
                 },
@@ -10816,6 +10816,21 @@
                   {
                     "type": "object",
                     "properties": {
+                      "sort": {
+                        "type": "string",
+                        "description": "The field to sort the results by. Only a fixed set of columns may be sorted on.",
+                        "default": "createdAt",
+                        "enum": [
+                          "name",
+                          "email",
+                          "role",
+                          "createdAt",
+                          "updatedAt",
+                          "lastActiveAt",
+                          "lastSignedInAt",
+                          "suspendedAt"
+                        ]
+                      },
                       "query": {
                         "type": "string",
                         "example": "jane"
@@ -14207,7 +14222,7 @@
           "secret": {
             "type": "string",
             "nullable": true,
-            "description": "The optional secret used to sign webhook requests.",
+            "description": "The optional secret used to sign webhook requests. Only returned to callers whose credentials have write access to webhook subscriptions; omitted from responses for read-only credentials.",
             "example": "ol_whs_1234567890abcdef"
           },
           "events": {

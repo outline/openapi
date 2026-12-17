@@ -14207,7 +14207,7 @@
           "secret": {
             "type": "string",
             "nullable": true,
-            "description": "The optional secret used to sign webhook requests.",
+            "description": "The optional secret used to sign webhook requests. Only returned to callers permitted to manage the subscription; it is always present in the responses to `webhookSubscriptions.create` and `webhookSubscriptions.update`, but in `webhookSubscriptions.list` it is only included for credentials with write access and is omitted for read-only API keys.",
             "example": "ol_whs_1234567890abcdef"
           },
           "events": {

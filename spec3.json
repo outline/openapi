@@ -4388,6 +4388,7 @@
                     "properties": {
                       "query": {
                         "type": "string",
+                        "maxLength": 1000,
                         "description": "Search query to match against document titles"
                       },
                       "filters": {
@@ -4532,6 +4533,7 @@
                     "properties": {
                       "query": {
                         "type": "string",
+                        "maxLength": 1000,
                         "example": "hiring"
                       },
                       "filters": {

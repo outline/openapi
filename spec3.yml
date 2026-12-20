@@ -3178,6 +3178,7 @@ paths:
                   properties:
                     query:
                       type: string
+                      maxLength: 1000
                       description: Search query to match against document titles
                     filters:
                       type: array
@@ -3298,6 +3299,7 @@ paths:
                   properties:
                     query:
                       type: string
+                      maxLength: 1000
                       example: hiring
                     filters:
                       type: array
